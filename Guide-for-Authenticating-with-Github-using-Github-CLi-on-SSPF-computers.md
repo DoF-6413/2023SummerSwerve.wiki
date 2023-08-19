@@ -18,7 +18,7 @@
 1. Hit enter (This should open up a new browser where you can login to github)
 1. use `git config user.name "<YOUR_GITHUB_USERNAME>"`
 1. use `git config user.email "<YOUR_GITHUB_EMAIL>"`
-1. `git pull`
+1. use `git pull`
 1. use `git add .`
 1. use `git commit -m "<YOUR_COMMIT_MESSAGE>`
 1. use `git push` to send local commit to Github
