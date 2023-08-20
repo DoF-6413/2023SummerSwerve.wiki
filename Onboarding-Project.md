@@ -12,19 +12,22 @@ Use Sleeper for testing (2023 Comp Robot)
 Can test with electrical/test board
 
 
-By the end of this exercise, students should have an understanding of the Command-Based Code Structure
-how to find information regarding their issues
+By the end of this exercise, students should have an understanding of:
+- the Command-Based Code Structure
+- how to find information regarding their issues
 understanding the CAN-Bus
-how to code Neo motors to spin in a differential drive set up
-Understand the difference between teleop and auto
-how to link robot functionality with operator controls.
-Important Robot-Specific Values/Math:
-Gear Ratio on Drivetrain: 8.68
-Wheel Diameter = 6 inches
-Ticks/Gear Ratio = Rotations
-Revolutions x Circumference of Wheel = Distance Traveled
-Circumference Units = Units of Distance Traveled
-Circumference = Wheel Diameter * Pi (2pi * Radius)
+- how to code Neo motors to spin in a differential drive set up
+- Understand the difference between teleop and auto
+- how to link robot functionality with operator controls.
+
+- Important Robot-Specific Values/Math:
+    - Gear Ratio on Drivetrain: 8.68
+    - Wheel Diameter = 6 inches
+    - Ticks/Gear Ratio = Rotations
+    - Revolutions x Circumference of Wheel = Distance Traveled
+    - Circumference Units = Units of Distance Traveled
+    - Circumference = Wheel Diameter * Pi (2pi * Radius)
+
 Hint: Use the Units and Math libraries to help with math (pls dont do manually 😭)
 Note: Other ways to solve for gear ratio pls dont get stuck here if you need help ask
 Note Before Beginning: 
@@ -73,8 +76,8 @@ End by stopping motors
 
 ### Links:
 
-[FRC Java Coding Resourses](https://docs.google.com/document/d/1rhTbiABr6ecBBKDRp5yGZsEtH_Oi-la1aiikOjEh0Hw/edit?usp=drivesdk) (Includes Links and Definitions)
-[DoF's Example Code](https://github.com/DoF-6413/DifferientialDrive)
+- [FRC Java Coding Resourses](https://docs.google.com/document/d/1rhTbiABr6ecBBKDRp5yGZsEtH_Oi-la1aiikOjEh0Hw/edit?usp=drivesdk) (Includes Links and Definitions)
+- [DoF's Example Code](https://github.com/DoF-6413/DifferientialDrive)
 
 
 ### Notes: 
